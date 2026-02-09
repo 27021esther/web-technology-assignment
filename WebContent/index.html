@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Servlet Assignments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            padding: 50px;
+            max-width: 700px;
+            width: 100%;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 40px;
+        }
+        .assignments {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .assignment {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .assignment:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        .assignment h2 {
+            color: white;
+            margin-top: 0;
+        }
+        .assignment p {
+            color: #f0f0f0;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        .assignment a {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        .assignment a:hover {
+            background-color: #f0f0f0;
+        }
+        @media (max-width: 600px) {
+            .assignments {
+                grid-template-columns: 1fr;
+            }
+            .container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Servlet Assignments</h1>
+        <div class="assignments">
+            <div class="assignment">
+                <h2>Assignment 1</h2>
+                <h3 style="color: white; margin-top: 5px;">Login Servlet</h3>
+                <p>Validate user login with password strength checking.</p>
+                <p><strong>Features:</strong></p>
+                <p>• Username & Password input<br>
+                   • Password validation (8+ chars)<br>
+                   • Personalized response</p>
+                <a href="Login.html">Go to Login →</a>
+            </div>
+            <div class="assignment">
+                <h2>Assignment 2</h2>
+                <h3 style="color: white; margin-top: 5px;">Send Redirect</h3>
+                <p>Redirect users to Google with search query.</p>
+                <p><strong>Features:</strong></p>
+                <p>• Input field for search query<br>
+                   • Fetch button to submit<br>
+                   • Redirect to Google Search</p>
+                <a href="Redirect.html">Go to Search →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
